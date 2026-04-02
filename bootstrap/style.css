@@ -1,0 +1,48 @@
+.navBar{
+    position: fixed;
+    width: 100%;
+    padding: 15px;
+    text-align: center;
+    z-index: 1000;
+
+
+   
+
+
+
+}
+.grandeza{
+     height: 100vh;
+     background-color: red;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+    
+     
+    
+}
+
+.grandezaDue{
+    height: 50vh;
+    background-color: red;
+}
+
+ .navBar a{
+    text-decoration: none;
+    color: white;
+    justify-content: center;
+    font-size: 25px;
+    margin: 0 15px;
+ }
+
+.titolo{
+    padding: 60px;
+    text-align: center;
+    background-color: aqua;
+    color: white;
+    
+}
+.dimensioneFoto{
+    width: 300px;
+    height: 400px;
+}

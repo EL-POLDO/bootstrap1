@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <title>Cinema</title>
+</head>
+
+<body>
+    <nav class="navBar bg-danger">
+        <a href="./index.html">Home</a>
+        <a href="">Dove Siamo</a>
+        <a href="">Recensioni</a>
+        <a href="">Lavora con noi</a>
+    </nav>
+
+    <header class="grandeza">
+        <h1>Hero section</h1>
+    </header>
+
+    <section class="bg-dark">
+        <div class="container bg-danger">
+            <div class="row">
+                <div class="col-md-4 text-center">
+                    <article>
+                        <h2>IL DITTATORE</h2>
+                        <a href="https://www.rottentomatoes.com" target="_blank">
+                            <img src="/media/Dittatore.jpg" class="dimensioneFoto"
+                                alt="Copertina del film Il Dittatore">
+                        </a>
+                        <p>L'eroica storia di un dittatore che ha rischiato la sua vita per fare in modo che la
+                            democrazia non prenda piede nel Paese che sta amorevolmente opprimendo.</p>
+                    </article>
+                </div>
+                <div class="col-md-4 text-center">
+                    <article>
+                        <h2>AMERICAN SNIPER</h2>
+                        <a href="https://www.rottentomatoes.com" target="_blank">
+                            <img src="./media/americanS.jpg" class="dimensioneFoto"
+                                alt="Copertina del film American Sniper">
+                        </a>
+                        <p>Chris Kyle è un tiratore scelto arruolato nei Navy SEAL e sposato con Tanya. Una volta
+                            terminata l'istruzione militare, l'uomo viene inviato in missione a Falluja, in Iraq, dove
+                            viene impiegato come cecchino per proteggere i suoi commilitoni. Grazie alla sua abilità,
+                            diventa il soldato più letale nella storia delle forze armate statunitensi.</p>
+                    </article>
+                </div>
+                <div class="col-md-4 text-center">
+                    <article>
+                        <h2>TITANIC</h2>
+                        <a href="https://www.rottentomatoes.com" target="_blank">
+                            <img src="./media/titanic.jpg" class="dimensioneFoto" alt="Copertina del film Titanic">
+                        </a>
+                        <p>Il transatlantico Titanic, considerato un gioiello tecnologico ed il più lussuoso piroscafo
+                            da crociera mai realizzato, salpa dall'Inghilterra il dieci aprile del 1912 con oltre 1500
+                            passeggeri a bordo per il suo viaggio inaugurale. I viaggiatori sono collocati in tre
+                            classi, riflesso delle differenze sociali.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section class="grandezaDue">
+        <h2 class="text-center">Vuoi lavorare con noi? Compila i tuoi dati</h2>
+        <div>
+            <form>
+                <div class="w-50 mx-auto mb-3">
+                    <input type="text" placeholder="Nome Cognome" class="form-control">
+                </div>
+                <div class="w-50 mx-auto mb-3">
+                    <input type="email" placeholder="Inserisci la tua email" class="form-control">
+                </div>
+                <div class="w-50 mx-auto mb-3">
+                    <textarea placeholder="Scrivi la tua esperienza" rows="4" class="form-control"></textarea>
+                </div>
+                <div class="w-50 mx-auto text-center">
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalForm">
+                        Invia
+                    </button>
+                </div>
+            </form>
+        </div>
+        <div class="modal fade" id="modalForm" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-body text-center">
+                        Grazie per averci contattato
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Chiudi</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-dark text-white text-center p-3">
+        <p>P.IVA: 1234567890</p>
+        <p>Proprietario del blog: Rafael</p>
+    </footer>
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
